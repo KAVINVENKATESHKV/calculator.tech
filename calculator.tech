@@ -1,0 +1,30 @@
+import java.util.*;
+public class calci{
+    public static void main(String args[]){
+        Scanner kavin=new Scanner(System.in);
+        int k=kavin.nextInt();
+        char s=kavin.next().charAt(0);
+        int n=kavin.nextInt();
+        if(s =='+'){
+            int sum=k+n;
+            System.out.println(sum);
+        }
+        else if(s =='*'){
+            int pro=k*n;
+            System.out.println(pro);
+        }
+        else if(s =='-'){
+           System.out.println(k-n);
+        }
+        else if(s =='%'){
+           System.out.println(k%n);
+        }
+        else if(s =='/'){
+            float res=(float)k/n;
+            System.out.println(res);
+        }
+        else{
+            System.out.println("Not a proper input for operations !");
+        }
+    }
+}
